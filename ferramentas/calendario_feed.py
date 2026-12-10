@@ -9,22 +9,15 @@ CTA_CONSTROI = "Entre pelo link da bio"
 CTA_DEPOSITO = "Seja parceiro: link da bio"
 
 CALENDARIO = [
-    dict(data="2026-12-11", publico="Quem constrói", tema="Como funciona em 3 passos", slides=[
-        dict(tipo="capa", olho="COMO FUNCIONA", titulo="Sua cotação de material em *3 passos*",
-             texto="Sem ir de loja em loja. Sem repetir a mesma lista para cada depósito."),
-        dict(tipo="passo", n=1, titulo="Monte sua lista",
-             texto="Material e quantidade, uma vez só. Se quiser, monte junto com seu pedreiro."),
-        dict(tipo="passo", n=2, titulo="Os depósitos respondem",
-             texto="Depósitos de Assis e região mandam propostas pelo celular. Você não precisa cobrar ninguém."),
-        dict(tipo="passo", n=3, titulo="Compare e escolha",
-             texto="Preço, prazo de entrega e pagamento lado a lado. Você decide com calma, sem compromisso."),
-        dict(tipo="capa", olho="LANÇAMENTO 11/01 EM ASSIS", titulo="Grátis para quem *constrói*",
-             texto="Entre na Turma Fundadora e seja dos primeiros a receber propostas.", cta=CTA_CONSTROI),
-    ], legenda="""Cotar material de construção não precisa tomar a sua semana. 🧱
-No Smart Prumo é assim: você monta a lista uma vez, os depósitos de Assis e região mandam as propostas, e você compara preço, prazo e pagamento na mesma tela.
-Arrasta para o lado e veja os 3 passos. 👉
-O lançamento é em 11/01, aqui em Assis. Entre na Turma Fundadora pelo link da bio.
-#Assis #Construcao #Reforma #MaterialDeConstrucao #SmartPrumo"""),
+    dict(data="2026-12-11", publico="Quem constrói", tema="O que é a Turma Fundadora", slides=[
+        dict(tipo="capa", olho="TURMA FUNDADORA", titulo="O que é a *Turma Fundadora*?",
+             texto="As primeiras pessoas a usar o Smart Prumo em Assis.",
+             itens=["Aviso assim que abrir, em 11/01", "Ajuda para montar a primeira lista", "Primeiras cotações de Assis", "Grátis e sem compromisso"],
+             cta=CTA_CONSTROI),
+    ], legenda="""Você já ouviu a gente falar da Turma Fundadora. Mas o que é? 🧡
+São as primeiras pessoas a usar o Smart Prumo em Assis. Quem entra recebe o aviso assim que abrir, pode montar a primeira lista com a nossa ajuda e está entre os primeiros a receber propostas dos depósitos da região.
+É grátis e sem compromisso. Entre pelo link da bio.
+#Assis #Construcao #Reforma #SmartPrumo"""),
 
     dict(data="2026-12-12", publico="Quem constrói", tema="Marco: falta um mês", slides=[
         dict(tipo="marco", n=30, titulo="Falta um mês!",

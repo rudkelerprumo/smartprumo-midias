@@ -6,7 +6,7 @@ Gerado por `ferramentas/gerar_feed.py` a partir de `ferramentas/calendario_feed.
 
 | Data | Público | Tema | Formato | Arquivos |
 | --- | --- | --- | --- | --- |
-| 11/12 | Quem constrói | Como funciona em 3 passos | Carrossel (5) | 2026-12-11-01.jpg, 2026-12-11-02.jpg, 2026-12-11-03.jpg, 2026-12-11-04.jpg, 2026-12-11-05.jpg |
+| 11/12 | Quem constrói | O que é a Turma Fundadora | Post único | 2026-12-11.jpg |
 | 12/12 | Quem constrói | Marco: falta um mês | Post único | 2026-12-12.jpg |
 | 14/12 | Depósitos | Clientes com obra de verdade | Post único | 2026-12-14.jpg |
 | 16/12 | Quem constrói | Jeito antigo x jeito Smart Prumo | Carrossel (4) | 2026-12-16-01.jpg, 2026-12-16-02.jpg, 2026-12-16-03.jpg, 2026-12-16-04.jpg |
@@ -25,14 +25,13 @@ Gerado por `ferramentas/gerar_feed.py` a partir de `ferramentas/calendario_feed.
 
 ## Legendas
 
-### 2026-12-11 — Como funciona em 3 passos
+### 2026-12-11 — O que é a Turma Fundadora
 
 ```
-Cotar material de construção não precisa tomar a sua semana. 🧱
-No Smart Prumo é assim: você monta a lista uma vez, os depósitos de Assis e região mandam as propostas, e você compara preço, prazo e pagamento na mesma tela.
-Arrasta para o lado e veja os 3 passos. 👉
-O lançamento é em 11/01, aqui em Assis. Entre na Turma Fundadora pelo link da bio.
-#Assis #Construcao #Reforma #MaterialDeConstrucao #SmartPrumo
+Você já ouviu a gente falar da Turma Fundadora. Mas o que é? 🧡
+São as primeiras pessoas a usar o Smart Prumo em Assis. Quem entra recebe o aviso assim que abrir, pode montar a primeira lista com a nossa ajuda e está entre os primeiros a receber propostas dos depósitos da região.
+É grátis e sem compromisso. Entre pelo link da bio.
+#Assis #Construcao #Reforma #SmartPrumo
 ```
 
 ### 2026-12-12 — Marco: falta um mês
