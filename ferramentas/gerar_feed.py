@@ -17,6 +17,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 SAIDA = RAIZ / "feed-contagem"
 LOGO = base64.b64encode((RAIZ / "ferramentas" / "logo.png").read_bytes()).decode()
 LARANJA = "#ff560a"
+SLOGAN = ('Conectamos quem constrói <span class="l">com quem fornece.</span>')
 
 CHECK = f'<svg width="40" height="40" viewBox="0 0 40 40"><circle cx="20" cy="20" r="17" fill="none" stroke="{LARANJA}" stroke-width="3.5"/><path d="M12 20.5l5.5 5.5L28 15" fill="none" stroke="{LARANJA}" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/></svg>'
 XIS = '<svg width="40" height="40" viewBox="0 0 40 40"><circle cx="20" cy="20" r="17" fill="none" stroke="#777" stroke-width="3.5"/><path d="M14 14l12 12M26 14L14 26" stroke="#777" stroke-width="3.8" stroke-linecap="round"/></svg>'
@@ -57,11 +58,12 @@ h2{{font-family:'Montserrat';font-weight:800;font-size:66px;line-height:1.1;lett
 .num.hoje{{font-size:170px;letter-spacing:-4px}}
 .rot{{font-family:'Montserrat';font-weight:800;font-size:54px;line-height:1.08}}
 .barra{{width:120px;height:4px;background:{LARANJA};margin:66px 0 40px}}
-.cta{{position:absolute;left:84px;bottom:84px;background:{LARANJA};color:#111;border-radius:48px;padding:24px 46px;font-family:'Montserrat';font-weight:800;font-size:38px}}
-.arraste{{position:absolute;left:86px;bottom:104px;font-family:'Montserrat';font-weight:700;font-size:32px;color:#fff}}
+.cta{{position:absolute;left:84px;bottom:112px;background:{LARANJA};color:#111;border-radius:48px;padding:24px 46px;font-family:'Montserrat';font-weight:800;font-size:38px}}
+.arraste{{position:absolute;left:86px;bottom:132px;font-family:'Montserrat';font-weight:700;font-size:32px;color:#fff}}
 .arraste i{{color:{LARANJA};font-style:normal}}
 .pag{{position:absolute;right:86px;top:112px;font-family:'Montserrat';font-weight:700;font-size:28px;color:#888}}
-.arroba{{position:absolute;right:85px;bottom:110px;font-family:'Montserrat';font-weight:700;font-size:31px;color:#bdbdbd}}
+.slogan{{position:absolute;left:86px;right:86px;bottom:44px;padding-top:22px;border-top:2px solid #262626;font-family:'Montserrat';font-weight:700;font-size:30px;color:#d6d6d6}}
+.arroba{{position:absolute;right:85px;bottom:138px;font-family:'Montserrat';font-weight:700;font-size:31px;color:#bdbdbd}}
 """
 
 
@@ -119,7 +121,7 @@ def montar_html(s, i, total):
         pag = ""
     return (f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>{canto}'
             f'<img class="logo" src="data:image/png;base64,{LOGO}">{pag}<div class="corpo">{miolo(s)}</div>'
-            f'{rodape}<div class="arroba">@smart_prumo</div></body></html>')
+            f'{rodape}<div class="arroba">@smart_prumo</div><div class="slogan">{SLOGAN}</div></body></html>')
 
 
 def arquivos(post):
@@ -159,7 +161,7 @@ def main():
                 pg.set_content(montar_html(s, i, total))
                 pg.wait_for_timeout(120)
                 fim = pg.evaluate("document.querySelector('.corpo').getBoundingClientRect().bottom")
-                if fim > 1350 - 190:
+                if fim > 1350 - 220:
                     print(f"AVISO {nome}: conteúdo desce até {fim:.0f}px")
                 Image.open(io.BytesIO(pg.screenshot())).convert("RGB").save(SAIDA / nome, quality=92)
         nav.close()

@@ -26,6 +26,7 @@ São as primeiras pessoas a usar o Smart Prumo em Assis. Quem entra recebe o avi
     ], legenda="""Falta um mês! 🗓️
 Em 11 de janeiro o Smart Prumo abre em Assis: você monta a lista de material uma vez só e recebe propostas dos depósitos da região.
 Quem entra na Turma Fundadora recebe o aviso primeiro. Link na bio.
+Smart Prumo: conectamos quem constrói com quem fornece.
 #Assis #Construcao #Reforma #SmartPrumo"""),
 
     dict(data="2026-12-14", publico="Depósitos", tema="Clientes com obra de verdade", slides=[
@@ -36,6 +37,7 @@ Quem entra na Turma Fundadora recebe o aviso primeiro. Link na bio.
     ], legenda="""Dono de depósito: quanto tempo você gasta com orçamento que nunca vira venda? 🤔
 No Smart Prumo, o pedido chega com a lista pronta (material, quantidade e local da obra), de quem já está pronto para comprar. É só mandar sua proposta pelo celular.
 Depósitos fundadores começam sem custo na fase de lançamento. Seja parceiro pelo link da bio.
+Smart Prumo: conectamos quem constrói com quem fornece.
 #Assis #DepositoDeConstrucao #MaterialDeConstrucao #SmartPrumo"""),
 
     dict(data="2026-12-16", publico="Quem constrói", tema="Jeito antigo x jeito Smart Prumo", slides=[
@@ -53,6 +55,7 @@ Depósitos fundadores começam sem custo na fase de lançamento. Seja parceiro p
 Repetir a lista em cada loja, ligar, mandar mensagem, esperar o “vou ver e te retorno”…
 Com o Smart Prumo você manda uma lista só e as propostas chegam até você, todas na mesma tela.
 Arrasta para ver o antes e o agora. 👉 Lançamento em 11/01 em Assis, link na bio.
+Smart Prumo: conectamos quem constrói com quem fornece.
 #Assis #Reforma #Construcao #MaterialDeConstrucao #SmartPrumo"""),
 
     dict(data="2026-12-18", publico="Quem constrói", tema="Grátis para quem constrói", slides=[
@@ -63,6 +66,7 @@ Arrasta para ver o antes e o agora. 👉 Lançamento em 11/01 em Assis, link na 
 Para quem constrói ou reforma, nada. Montar a lista e receber as propostas dos depósitos é grátis.
 Você compara com calma e só fecha se quiser.
 Lançamento em 11/01 em Assis. Entre na Turma Fundadora pelo link da bio.
+Smart Prumo: conectamos quem constrói com quem fornece.
 #Assis #Construcao #Reforma #SmartPrumo"""),
 
     dict(data="2026-12-21", publico="Quem constrói", tema="Preço, prazo e pagamento lado a lado", slides=[
@@ -73,6 +77,7 @@ Lançamento em 11/01 em Assis. Entre na Turma Fundadora pelo link da bio.
 Na obra, prazo de entrega, frete e forma de pagamento pesam tanto quanto o preço.
 No Smart Prumo você vê tudo isso lado a lado, de cada depósito, antes de fechar.
 Lançamento em 11/01 em Assis. Link na bio.
+Smart Prumo: conectamos quem constrói com quem fornece.
 #Assis #Construcao #Reforma #MaterialDeConstrucao #SmartPrumo"""),
 
     dict(data="2026-12-23", publico="Depósitos", tema="Por que ser depósito fundador", slides=[
@@ -93,6 +98,7 @@ Lançamento em 11/01 em Assis. Link na bio.
     ], legenda="""Tem depósito de material em Assis ou região? Esse post é para você. 🏗️
 Os depósitos fundadores começam sem custo, recebem pedidos com a lista pronta e respondem pelo celular. O cadastro é feito junto com você, em uns 15 minutos.
 Arrasta para ver tudo. 👉 Seja parceiro pelo link da bio.
+Smart Prumo: conectamos quem constrói com quem fornece.
 #Assis #DepositoDeConstrucao #MaterialDeConstrucao #SmartPrumo"""),
 
     dict(data="2026-12-25", publico="Quem constrói", tema="Natal: mais tempo para o que importa", slides=[
@@ -101,6 +107,7 @@ Arrasta para ver tudo. 👉 Seja parceiro pelo link da bio.
     ], legenda="""Feliz Natal! 🎄
 Que sobre menos tempo correndo atrás de orçamento e mais tempo com quem a gente ama.
 Um abraço da equipe Smart Prumo para todas as famílias de Assis e região.
+Smart Prumo: conectamos quem constrói com quem fornece.
 #FelizNatal #Assis #SmartPrumo"""),
 
     dict(data="2026-12-28", publico="Quem constrói", tema="Serve para reforma pequena", slides=[
@@ -110,6 +117,7 @@ Um abraço da equipe Smart Prumo para todas as famílias de Assis e região.
     ], legenda="""“Ah, mas minha obra é pequena…” Serve também! 🛁
 Banheiro novo, cozinha, muro, ampliação ou a casa inteira: se tem lista de material, dá para receber propostas dos depósitos de Assis e região.
 Lançamento em 11/01. Entre na Turma Fundadora pelo link da bio.
+Smart Prumo: conectamos quem constrói com quem fornece.
 #Assis #Reforma #Construcao #SmartPrumo"""),
 
     dict(data="2026-12-30", publico="Quem constrói", tema="Monte a lista com seu pedreiro", slides=[
@@ -119,6 +127,7 @@ Lançamento em 11/01. Entre na Turma Fundadora pelo link da bio.
     ], legenda="""Dica de quem entende de obra: monte a lista de material junto com seu pedreiro. 👷
 Ele sabe o que vai precisar e na quantidade certa, e você evita compra repetida e material sobrando.
 Quem está na Turma Fundadora ainda pode montar a primeira lista com a nossa ajuda. Link na bio.
+Smart Prumo: conectamos quem constrói com quem fornece.
 #Assis #Construcao #Reforma #Pedreiro #SmartPrumo"""),
 
     dict(data="2027-01-01", publico="Quem constrói", tema="Feliz 2027: o ano da sua obra", slides=[
@@ -127,6 +136,7 @@ Quem está na Turma Fundadora ainda pode montar a primeira lista com a nossa aju
     ], legenda="""Feliz 2027! 🎉
 Se este é o ano da sua obra ou da sua reforma, comece com o pé direito: lista pronta e propostas dos depósitos da região, sem ir de loja em loja.
 Daqui a 10 dias o Smart Prumo abre em Assis. Link na bio.
+Smart Prumo: conectamos quem constrói com quem fornece.
 #FelizAnoNovo #Assis #Construcao #Reforma #SmartPrumo"""),
 
     dict(data="2027-01-04", publico="Quem constrói", tema="Marco: falta uma semana", slides=[
@@ -135,6 +145,7 @@ Daqui a 10 dias o Smart Prumo abre em Assis. Link na bio.
     ], legenda="""Falta uma semana! ⏳
 Em 11/01 o Smart Prumo abre em Assis. Quem está na Turma Fundadora recebe o aviso assim que abrir e já pode mandar a primeira lista.
 Ainda não entrou? Link na bio.
+Smart Prumo: conectamos quem constrói com quem fornece.
 #Assis #Construcao #Reforma #SmartPrumo"""),
 
     dict(data="2027-01-06", publico="Quem constrói", tema="Perguntas frequentes", slides=[
@@ -157,6 +168,7 @@ Ainda não entrou? Link na bio.
     ], legenda="""Separamos as perguntas que mais chegam para a gente. 🙋
 Quanto custa, se é obrigado a fechar, quais depósitos participam, se serve para obra pequena… Arrasta para ver as respostas. 👉
 Ficou alguma dúvida? Comenta aqui que a gente responde.
+Smart Prumo: conectamos quem constrói com quem fornece.
 #Assis #Construcao #Reforma #SmartPrumo"""),
 
     dict(data="2027-01-08", publico="Quem constrói", tema="Feito para Assis", slides=[
@@ -166,6 +178,7 @@ Ficou alguma dúvida? Comenta aqui que a gente responde.
     ], legenda="""O Smart Prumo nasceu aqui. 📍
 Começamos por Assis porque é a nossa cidade: depósitos daqui, gente que conhece quem constrói aqui.
 Faltam 3 dias para o lançamento. Entre na Turma Fundadora pelo link da bio.
+Smart Prumo: conectamos quem constrói com quem fornece.
 #Assis #AssisSP #Construcao #SmartPrumo"""),
 
     dict(data="2027-01-10", publico="Quem constrói", tema="Marco: é amanhã", slides=[
@@ -174,6 +187,7 @@ Faltam 3 dias para o lançamento. Entre na Turma Fundadora pelo link da bio.
     ], legenda="""É amanhã! 🚀
 Amanhã, 11/01, o Smart Prumo abre em Assis. Entre hoje na Turma Fundadora e seja dos primeiros a mandar a lista.
 Link na bio.
+Smart Prumo: conectamos quem constrói com quem fornece.
 #Assis #Construcao #Reforma #SmartPrumo"""),
 
     dict(data="2027-01-11", publico="Quem constrói", tema="Marco: chegou o dia", slides=[
@@ -182,5 +196,6 @@ Link na bio.
     ], legenda="""Chegou o dia! 🎉
 O Smart Prumo está aberto em Assis. Monte sua lista de material e receba propostas dos depósitos da região, tudo na mesma tela.
 Obrigado a todo mundo que acompanhou a contagem. Link na bio!
+Smart Prumo: conectamos quem constrói com quem fornece.
 #Assis #Construcao #Reforma #MaterialDeConstrucao #SmartPrumo"""),
 ]

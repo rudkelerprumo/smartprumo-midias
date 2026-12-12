@@ -2,6 +2,7 @@
 
 Um story por dia, postado pelo app (com figurinha de link e música).
 Arquivo do dia: `stories-contagem/AAAA-MM-DD.jpg`.
+Desde 12/12 as artes trazem o slogan "Conectamos quem constrói com quem fornece." (aplicado por `ferramentas/slogan_stories.py`).
 
 | Data | Faltam | Público | Motivo |
 | --- | --- | --- | --- |
