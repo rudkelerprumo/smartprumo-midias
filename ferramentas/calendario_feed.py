@@ -29,7 +29,24 @@ Quem entra na Turma Fundadora recebe o aviso primeiro. Link na bio.
 Smart Prumo: conectamos quem constrói com quem fornece.
 #Assis #Construcao #Reforma #SmartPrumo"""),
 
-    dict(data="2026-12-14", publico="Depósitos", tema="Clientes com obra de verdade", slides=[
+    dict(data="2026-12-13", publico="Quem constrói", tema="Domingo: lista a qualquer hora e obra organizada", slides=[
+        dict(tipo="capa", olho="DOMINGO DE CHURRASCO", titulo="Lembrou do material *no meio do churrasco*?",
+             texto="Cimento, areia, aquele piso que faltou… e a loja só abre amanhã."),
+        dict(tipo="capa", olho="A QUALQUER HORA", titulo="Mande a lista *na hora*, até no domingo",
+             itens=["Plataforma aberta 24 horas", "Direto do celular, de onde estiver", "Os depósitos recebem a lista pronta"]),
+        dict(tipo="capa", olho="E AÍ VEM A DÚVIDA…", titulo="Quanto eu *já gastei* nessa obra?",
+             texto="Nota na gaveta, caderneta perdida, conta de cabeça no fim do mês."),
+        dict(tipo="capa", olho="COM O SMART PRUMO", titulo="Tudo *organizado* num lugar só",
+             texto="Sem caderneta e sem papel para guardar.",
+             itens=["O que você pediu", "De qual depósito comprou", "Quanto pagou em cada compra"], cta=CTA_CONSTROI),
+    ], legenda="""Domingo, churrasco com a família… e do nada vem a lembrança: “faltou o material da obra!” 🍖
+Com o Smart Prumo você não precisa esperar segunda-feira: manda a lista na hora, pelo celular, a plataforma fica aberta 24 horas.
+E aquela dúvida de “quanto eu já gastei nessa obra?” também fica para trás: o que você pediu, de quem comprou e quanto pagou fica tudo organizado num lugar só. Sem caderneta, sem papel guardado.
+Arrasta para ver. 👉 Lançamento em 11/01 em Assis, link na bio.
+Smart Prumo: conectamos quem constrói com quem fornece.
+#Assis #Construcao #Reforma #Domingo #SmartPrumo"""),
+
+    dict(data="2026-12-14",publico="Depósitos", tema="Clientes com obra de verdade", slides=[
         dict(tipo="capa", olho="PARA DEPÓSITOS", titulo="Clientes com *obra de verdade*",
              texto="Quem manda a lista já sabe o que precisa e está pronto para comprar.",
              itens=["Pedido com material, quantidade e local", "Responda pelo celular", "Sem custo na fase de lançamento"],

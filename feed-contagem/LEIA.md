@@ -8,6 +8,7 @@ Gerado por `ferramentas/gerar_feed.py` a partir de `ferramentas/calendario_feed.
 | --- | --- | --- | --- | --- |
 | 11/12 | Quem constrói | O que é a Turma Fundadora | Post único | 2026-12-11.jpg |
 | 12/12 | Quem constrói | Marco: falta um mês | Post único | 2026-12-12.jpg |
+| 13/12 | Quem constrói | Domingo: lista a qualquer hora e obra organizada | Carrossel (4) | 2026-12-13-01.jpg, 2026-12-13-02.jpg, 2026-12-13-03.jpg, 2026-12-13-04.jpg |
 | 14/12 | Depósitos | Clientes com obra de verdade | Post único | 2026-12-14.jpg |
 | 16/12 | Quem constrói | Jeito antigo x jeito Smart Prumo | Carrossel (4) | 2026-12-16-01.jpg, 2026-12-16-02.jpg, 2026-12-16-03.jpg, 2026-12-16-04.jpg |
 | 18/12 | Quem constrói | Grátis para quem constrói | Post único | 2026-12-18.jpg |
@@ -42,6 +43,17 @@ Em 11 de janeiro o Smart Prumo abre em Assis: você monta a lista de material um
 Quem entra na Turma Fundadora recebe o aviso primeiro. Link na bio.
 Smart Prumo: conectamos quem constrói com quem fornece.
 #Assis #Construcao #Reforma #SmartPrumo
+```
+
+### 2026-12-13 — Domingo: lista a qualquer hora e obra organizada
+
+```
+Domingo, churrasco com a família… e do nada vem a lembrança: “faltou o material da obra!” 🍖
+Com o Smart Prumo você não precisa esperar segunda-feira: manda a lista na hora, pelo celular, a plataforma fica aberta 24 horas.
+E aquela dúvida de “quanto eu já gastei nessa obra?” também fica para trás: o que você pediu, de quem comprou e quanto pagou fica tudo organizado num lugar só. Sem caderneta, sem papel guardado.
+Arrasta para ver. 👉 Lançamento em 11/01 em Assis, link na bio.
+Smart Prumo: conectamos quem constrói com quem fornece.
+#Assis #Construcao #Reforma #Domingo #SmartPrumo
 ```
 
 ### 2026-12-14 — Clientes com obra de verdade
